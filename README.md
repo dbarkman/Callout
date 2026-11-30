@@ -55,3 +55,7 @@ Run the timing tests:
 ```bash
 cd CalloutCore && swift test
 ```
+
+## License
+
+[MIT](LICENSE).
