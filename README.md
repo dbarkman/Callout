@@ -1,7 +1,7 @@
 # Callout
 
-A one-minute workout interval timer for iPhone. Start a round, put the phone down, and a
-deep voice calls out the time left so you never have to look at the screen.
+A one-minute workout interval timer for iPhone. Start a round, put the phone down, and an
+encouraging coach calls out the time left so you never have to look at the screen.
 
 ## How a round sounds
 
